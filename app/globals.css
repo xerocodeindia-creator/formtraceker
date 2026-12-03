@@ -675,3 +675,41 @@ body:before{
 .btn.danger:hover{background:rgba(239,68,68,.12)}
 .trackinglinkurl{grid-template-columns:minmax(0,1fr) auto auto!important}
 @media(max-width:640px){.trackinglinkurl{grid-template-columns:1fr 1fr!important}.trackinglinkurl code{grid-column:1/-1}}
+
+/* Campaign page layout (3 Dec 2026) — same dark + violet theme */
+.fmwrap{place-items:start center!important;padding:26px 16px 50px!important}
+.fmcol{width:min(100%,480px);display:grid;gap:16px;position:relative;z-index:1}
+.fmhead{display:flex;align-items:center;gap:14px}
+.fmlogo{width:62px;height:62px;border-radius:16px;background:#fff;object-fit:contain;padding:8px;border:1px solid rgba(145,145,165,.25);box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.fmlogotext{display:grid;place-items:center;font:800 28px 'Space Grotesk',sans-serif;color:#fff;background:linear-gradient(135deg,#7654f6,#a365f5);padding:0}
+.fmtitle{font:700 26px 'Space Grotesk',sans-serif;margin:0 0 6px;color:#f5f4fb;letter-spacing:-.5px}
+.fmverified{display:inline-block;font-size:12px;font-weight:700;color:#77e3ca;background:rgba(16,43,44,.9);border:1px solid #31504e;border-radius:30px;padding:4px 10px}
+.fmreward{text-align:center;padding:22px 18px;border-radius:22px;background:linear-gradient(145deg,rgba(118,84,246,.22),rgba(163,101,245,.10));border:1px solid rgba(183,151,255,.35);box-shadow:0 12px 34px rgba(118,84,246,.18)}
+.fmrewardlabel{font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#bba8ff}
+.fmrewardamt{font:800 52px 'Space Grotesk',sans-serif;line-height:1.1;margin:6px 0 2px;background:linear-gradient(110deg,#fff,#cbb8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fmrewardsub{font-weight:700;color:#f5f4fb}
+.fmreward p{margin:10px 0 0;color:#a9a7b8;font-size:14px}
+.fmcard{width:100%!important;padding:24px!important}
+.fmcardtitle{font:700 19px 'Space Grotesk',sans-serif;color:#f5f4fb;margin-top:6px}
+.fmcardsub{color:#9999a8!important;font-size:13.5px;margin:6px 0 0}
+.fmconsent{font-size:12px;color:#8a889a!important;margin:0}
+.fmtrackbtn{width:100%;min-height:46px;border-radius:13px;background:transparent;border:1px solid rgba(183,151,255,.4);color:#cbb8ff;font-weight:700;cursor:pointer}
+.fmsection{padding:20px;border-radius:20px;background:linear-gradient(145deg,rgba(19,19,28,.94),rgba(9,9,14,.96));border:1px solid rgba(145,145,165,.22)}
+.fmsection h2{font:700 18px 'Space Grotesk',sans-serif;margin:0 0 14px;color:#f5f4fb}
+.fmsteps{display:grid;gap:10px}
+.fmstep{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:14px;background:rgba(5,5,10,.7);border:1px solid rgba(145,145,165,.18)}
+.fmstepno{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,#7654f6,#a365f5)}
+.fmstepdone{border-color:rgba(119,227,202,.4);background:rgba(16,43,44,.55)}
+.fmstepdone .fmstepno{background:#2bb68f}
+.fmstept{font-weight:700;color:#f5f4fb}
+.fmstepd{font-size:13.5px;color:#a9a7b8;margin-top:3px;line-height:1.5}
+.fmterms{margin:0;padding-left:18px;color:#a9a7b8;font-size:13.5px;line-height:1.6;display:grid;gap:6px}
+.fmhelp p{color:#a9a7b8;margin:0 0 12px}
+.fmhelpbtn{display:inline-block;text-decoration:none}
+.fmmodalbg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.65);display:grid;place-items:center;padding:16px}
+.fmmodal{position:relative;width:min(100%,420px);padding:24px;border-radius:22px;background:linear-gradient(145deg,#14131d,#0a0a10);border:1px solid rgba(183,151,255,.3);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.fmmodal h3{font:700 20px 'Space Grotesk',sans-serif;margin:0;color:#f5f4fb}
+.fmmodal .field input{background:rgba(5,5,10,.88);border:1px solid rgba(145,145,165,.25);color:#f5f4fb}
+.fmmodal .btn{width:100%}
+.fmclose{position:absolute;top:10px;right:12px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(145,145,165,.15);color:#f5f4fb;font-size:22px;cursor:pointer}
+.fmtrackres{margin:14px 0 0;padding:12px;border-radius:12px;background:rgba(118,84,246,.12);border:1px solid rgba(183,151,255,.3);color:#e6defc;font-size:14px;line-height:1.5}
