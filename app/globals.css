@@ -729,3 +729,15 @@ body:before{
 .fmagree{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#b5b3c2;line-height:1.5;cursor:pointer}
 .fmagree input{flex:0 0 auto;width:20px;height:20px;margin-top:1px;accent-color:#8b63ff}
 .fmagree a{color:#bba8ff;font-weight:700;text-decoration:none}
+/* Collapsible T&C / Privacy + full legal pages */
+.fmfold summary{list-style:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.fmfold summary::-webkit-details-marker{display:none}
+.fmfold summary h2{margin:0!important}
+.fmchev{color:#bba8ff;font-size:20px;transition:transform .2s;line-height:1}
+.fmfold[open] .fmchev{transform:rotate(180deg)}
+.fmfold[open] summary{margin-bottom:14px}
+.fmfull{display:inline-block;margin-top:14px;color:#bba8ff;font-weight:700;font-size:14px;text-decoration:none}
+.fmlegal h1{font:700 28px 'Space Grotesk',sans-serif;margin:6px 0 0;color:#f5f4fb}
+.fmlegalmeta{color:#8a889a;font-size:13px;margin:0}
+.fmlegalmeta a{color:#bba8ff}
+.fmlegalp{color:#a9a7b8;font-size:14px;line-height:1.6;margin:0}
